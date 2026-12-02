@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "berater",
+  "description": "KI-Berater für Verkauf und Preise, plus eine Anleitung für deinen eigenen Berater.",
+  "owner": {
+    "name": "Christopher Thanisch",
+    "url": "https://thanisch.co"
+  },
+  "plugins": [
+    {
+      "name": "berater",
+      "description": "Verkaufsgespräche im Stil von Jordan Belfort, Preise und Angebote im Stil von Alex Hormozi, eigener Berater nach Vorbild.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
